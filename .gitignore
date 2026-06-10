@@ -1,0 +1,9 @@
+/mongo/
+/postgres/
+node_modules/
+dist/
+build/
+coverage/
+
+.env*
+!.env.template
