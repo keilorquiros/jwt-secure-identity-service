@@ -16,3 +16,4 @@ Ideal como base sólida y escalable para aplicaciones modernas que requieren un 
 - `npm run dev`: Inicia la aplicación en modo desarrollo con recarga automática.
 - `npm run build`: Compila el proyecto de TypeScript a JavaScript.
 - `npm run start`: Inicia la aplicación en producción (requiere build previo).
+- `npm run seed`: Llena la base de datos con datos de prueba.

@@ -12,9 +12,7 @@ export class CreateCategoryDto {
 
     if (!name) return ["Misshing name"];
     if (!description) return ["Misshing description"];
-    if (isAvailable === undefined)
-      return [, new CreateCategoryDto(name, description, img)];
-
+    if (isAvailable === undefined) availableBoolean = true;
     if (typeof isAvailable !== "boolean") {
       if (isAvailable === "true" || isAvailable === "false")
         availableBoolean = isAvailable === "true";

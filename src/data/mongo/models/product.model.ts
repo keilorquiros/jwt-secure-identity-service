@@ -10,16 +10,16 @@ const productSchema = new mongoose.Schema({
     required: [true, "Description is required"],
   },
   img: {
-    type: String,
-    default: [],
+    type: Array,
+    default: [{}],
   },
   price: {
     type: Number,
-    default: 0,
+    required: [true, "Price is required"],
   },
   stock: {
     type: Number,
-    default: 0,
+    required: [true, "Stock is required"],
   },
   isAvailable: {
     type: Boolean,
@@ -37,4 +37,12 @@ const productSchema = new mongoose.Schema({
   },
 });
 
+productSchema.set("toJSON", {
+  virtuals: true,
+  versionKey: false,
+  transform: function (doc, ret: any, options) {
+    delete ret._id;
+    delete ret.__v;
+  },
+});
 export const ProductModel = mongoose.model("Product", productSchema);
